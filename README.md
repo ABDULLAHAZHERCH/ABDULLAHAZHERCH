@@ -8,12 +8,12 @@ PROFILE
 🎯 Focus     : Production web apps + practical AI features
 
 STACK
-🧠 Languages : TypeScript, Python, JavaScript, C#, C/C++
+🧠 Languages : TypeScript, Python, JavaScript, C#, C/C++, Php
 🎨 Frontend  : React, Next.js, Tailwind CSS
-⚙️ Backend   : Node.js, Flask, REST APIs
-🗄️ Data      : Supabase (Postgres), Firebase, SQL
+⚙️ Backend   : Node.js, Flask, REST APIs, Web Sockets
+🗄️ Data      : Supabase, Firebase, SQL, MySQL
 🤖 AI/ML     : LLM apps, Computer Vision, Data Science
-☁️ Cloud     : Azure, GCP
+☁️ Cloud     : Azure, GCP, AWS
 🛠️ Tooling   : Git, Linux, VS Code
 
 CURRENT
