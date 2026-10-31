@@ -3,7 +3,7 @@
 ```text
 PROFILE
 👤 Name      : Abdullah Azher Chaudhary
-💼 Role      : Full-Stack Engineer
+💼 Role      : Full Stack & Applied AI Engineer
 📍 Location  : Lahore, Pakistan
 🎯 Focus     : Production web apps + practical AI features
 
